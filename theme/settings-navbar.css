@@ -18,7 +18,7 @@ navbar text for icons
 /* nav bar autohide --------------------------------------------------------------------------------- */
 
 @media -moz-pref("ultima.navbar.autohide") {
-    #main-window:is([sizemode="normal"],[sizemode="maximized"]):not([customizing=""])  {
+    #main-window:is([sizemode="normal"],[sizemode="maximized"],[sizemode="fullscreen"]):not([customizing=""])  {
         @media not -moz-pref("ultima.spacing.compact") {
             #browser {margin-top:3px;}
         }
@@ -74,7 +74,7 @@ navbar text for icons
 }
 
 @media -moz-pref("ultima.navbar.float"), -moz-pref("ultima.navbar.float.fullsize") {
-    #main-window:is([sizemode="normal"],[sizemode="maximized"]):not([customizing=""])  {
+    #main-window:is([sizemode="normal"],[sizemode="maximized"],[sizemode="fullscreen"]):not([customizing=""])  {
         @media not -moz-pref("ultima.spacing.compact") {
             #browser {margin-top:3px;}
         }
